@@ -1,0 +1,1 @@
+Welcome to the GitWithTheProgram team wiki, established for our fall 2018 CSCI-362 course at CofC. Go Sports!
