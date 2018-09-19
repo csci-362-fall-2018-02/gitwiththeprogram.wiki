@@ -1,5 +1,7 @@
 # Anki
-
+* Spaced repetition system (fancy flashcards) popular among programmers and language learners
+* Clean, well-organized and fairly simply code
+* Written in Python, SQLite for databases
 # Maps
 * FLOSS alternative to Google Maps, which we consider important for the software community
 * Android frontend to OpenStreetMaps, building on other important FLOSS software
