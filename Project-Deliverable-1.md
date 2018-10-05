@@ -75,18 +75,18 @@ Stage 3: Retry, and a step-by-step
 
    .... I also had to get the other QT libraries through apt-get
 
-4) Go to Android Studio, select 
+4) Go to Android Studio, select the proper build module (googleDebugRelease) and build it. This took my Ryzen 2600x + 16GB ram machine 1hr 15 minutes, so be aware it might take a while.
 
-... got other QT libraries through apt-get
-... app compiles, can't get VM working. Trying to set up VM.
-... can't seem to get VM functioning. It'd be a VM within a VM so I'm unsurprised. Attempting to use phone
-... getting permission errors related to USB access via necessary adb tool, added  "SUBSYSTEM=="usb", ATTR{idVendor}=="0bb4", MODE="0666", GROUP="plugdev" to 51-android.rules in /etc/udev/rules.d where "0bb4" is your usb hub's vendor ID (found using lsusb) - didn't work.
-... giving up on VM functionality decide to get my phone working
-... still getting permission errors, unsure if it's occurring because of the passthrough from the host to VM or something else
-... attempt to deploy, but the APK doesn't support my architecture, it claims. Except that's wrong because I'm running it on my phone right now.
-... instead of directly deploying to my device, I deployed the apk to a file, and manually transferred it to my device
+You should be able to deploy it to a device and it should work. SHOULD.
 
-IT WORKED
-
-...except I still can't get the testing running. Playing around with android studio, but because of how they designed their project android studio does NOT like it. 
-...configure QtCreator, which seems to be running their build script, which is failing.
+ISSUES:
+     Their NDK settings seem to be misconfigured. The APK does not claim to support x64 architecture yet will run on my x64 device.
+     Their project build script will not function properly. 
+     The dependencies they list are incomplete, even after locating several that were needed but omitted from the repository the build script does not function.
+     The project structure they've set up seems to be incompatible with android studio's larger systems at play, this is what is halting me from employing their testing suites.
+     When utilizing the suggested IDE QtCreator, the project still fails to build
+     When utilizing the suggested IDE QtCreator, all the suggested dependencies, and manipulation of all possible build flags, the build script still fails to function.
+     When removing the QtCreator, and operating only via command line utilities and minimal manual dependencies in a clean environment, the build script will not run. 
+     It's behavior suggests the build script is dependent on a particular version of a compiler, or otherwise, yet the version is supplied nowhere for any such thing.
+     They possess no documentation as to the project internals that we have been made aware of. 
+     The project runs on significantly a outdated build tools and gradle version.
