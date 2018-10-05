@@ -80,13 +80,13 @@ Stage 3: Retry, and a step-by-step
 You should be able to deploy it to a device and it should work. SHOULD.
 
 ISSUES:
-     Their NDK settings seem to be misconfigured. The APK does not claim to support x64 architecture yet will run on my x64 device.
-     Their project build script will not function properly. 
-     The dependencies they list are incomplete, even after locating several that were needed but omitted from the repository the build script does not function.
-     The project structure they've set up seems to be incompatible with android studio's larger systems at play, this is what is halting me from employing their testing suites.
-     When utilizing the suggested IDE QtCreator, the project still fails to build
-     When utilizing the suggested IDE QtCreator, all the suggested dependencies, and manipulation of all possible build flags, the build script still fails to function.
-     When removing the QtCreator, and operating only via command line utilities and minimal manual dependencies in a clean environment, the build script will not run. 
-     It's behavior suggests the build script is dependent on a particular version of a compiler, or otherwise, yet the version is supplied nowhere for any such thing.
-     They possess no documentation as to the project internals that we have been made aware of. 
-     The project runs on significantly a outdated build tools and gradle version.
+  * Their NDK settings seem to be misconfigured. The APK does not claim to support x64 architecture yet will run on my x64 device.
+  * Their project build script will not function properly. 
+  * The dependencies they list are incomplete, even after locating several that were needed but omitted from the repository the build script does not function.
+  * The project structure they've set up seems to be incompatible with android studio's larger systems at play, this is what is halting me from employing their testing suites.
+  * When utilizing the suggested IDE QtCreator, the project still fails to build
+  * When utilizing the suggested IDE QtCreator, all the suggested dependencies, and manipulation of all possible build flags, the build script still fails to function.
+  * When removing the QtCreator, and operating only via command line utilities and minimal manual dependencies in a clean environment, the build script will not run. 
+  * It's behavior suggests the build script is dependent on a particular version of a compiler, or otherwise, yet the version is supplied nowhere for any such thing.
+  * They possess no documentation as to the project internals that we have been made aware of. 
+  * The project runs on significantly a outdated build tools and gradle version.
