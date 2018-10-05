@@ -1,4 +1,4 @@
-I'm going in a large amount of detail here, because the amount of time I've put into this, and what I've went through to get it this far is substantial. I'm hoping it will make up for our lateness, because I don't believe there has been a lack of effort. We simply got hit with something that was far more complicated than we anticipated.  
+I'm going in a large amount of detail here, because the amount of time I've put into this, and what I've went through to get it this far is substantial. I'm hoping it will make up for our lateness, because I don't believe there has been a lack of effort. We simply got hit with something that was far more complicated than we anticipated, and something I believe is outside the scope of what could be expected of students in this course.
 
 Stage 0:
 
@@ -77,7 +77,7 @@ Stage 3: Retry, and a step-by-step
 
 4) Go to Android Studio, select the proper build module (googleDebugRelease) and build it. This took my Ryzen 2600x + 16GB ram machine 1hr 15 minutes, so be aware it might take a while.
 
-You should be able to deploy it to a device and it should work. SHOULD.
+You should be able to deploy it to a device and it should run. SHOULD. But that didn't work for me.
 
 ISSUES:
   * Their NDK settings seem to be misconfigured. The APK does not claim to support x64 architecture yet will run on my x64 device.
@@ -90,3 +90,7 @@ ISSUES:
   * It's behavior suggests the build script is dependent on a particular version of a compiler, or otherwise, yet the version is supplied nowhere for any such thing.
   * They possess no documentation as to the project internals that we have been made aware of. 
   * The project runs on significantly a outdated build tools and gradle version.
+
+In my final semi-working process, I set up an alternate build system, using android studio, that bypasses the supplied build system. I found multiple dependencies that were not listed, and added them. Then, because of misconfigured settings and a misconfigured structure in the project, I had to bypass android studio's deployment system and manually download the APK to my computer. Email it to my device. Install it, and run it. This method will not allow debugging, nor will it allow running "native" tests.
+
+Considering all the issues mentioned above, it's no surprise that this process took has taken several days putting solid hours each day. I've enjoyed the work, but considering my experience I think it's fair to say that this is well beyond the scope of this class. I'm confident I can eventually get my own system set up, given enough time. And, as with what I've mentioned above, I can set up some form of a method which will allow my classmates to contribute and subsequently, we could complete the assignment. However, I question how realistic that could be, and what cost it would require. 
