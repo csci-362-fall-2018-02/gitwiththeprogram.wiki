@@ -1,3 +1,5 @@
+# John's Story
+
 I'm going in a large amount of detail here, because the amount of time I've put into this, and what I've went through to get it this far is substantial. I'm hoping it will make up for our lateness, because I don't believe there has been a lack of effort. We simply got hit with something that was far more complicated than we anticipated, and something I believe is outside the scope of what could be expected of students in this course.
 
 Stage 0:
@@ -94,3 +96,25 @@ ISSUES:
 In my final semi-working process, I set up an alternate build system, using android studio, that bypasses the supplied build system. I found multiple dependencies that were not listed, and added them. Then, because of misconfigured settings and a misconfigured structure in the project, I had to bypass android studio's deployment system and manually download the APK to my computer. Email it to my device. Install it, and run it. This method will not allow debugging, nor will it allow running "native" tests.
 
 Considering all the issues mentioned above, it's no surprise that this process took has taken several days putting solid hours each day. I've enjoyed the work, but considering my experience I think it's fair to say that this is well beyond the scope of this class. I'm confident I can eventually get my own system set up, given enough time. And, as with what I've mentioned above, I can set up some form of a method which will allow my classmates to contribute and subsequently, we could complete the assignment. However, I question how realistic that could be, and what cost it would require. 
+
+
+# Lauren's Story
+
+After several hours spent trying to build the Maps source code (see John's story above), I wasn't even getting as far as my teammates, whose code would at least start compiling. I had to deal with various issues resulting from a lack of hard disk space, a partially installed MySQL Server that refused to purge, and a library called boost that I was apparently missing. After John had so many issues with Maps, I decided to try to build the source code for Anki, our original choice of project, just to see if it would be any easier.
+
+* I managed to get rid of MySQL Server 5.7 (which was throwing up errors every time I tried to install something) after perusing a lot of StackExchange pages. I wasn't able to successfully reinstall it without getting the same errors, but I decided to ignore that for now.
+* I installed Python 3.7 from source (Anki requires it). This went relatively smoothly. I learned about the configure/make/make install sequence.
+* I installed Qt 5.9.0 (Anki requires it) from a .run file downloaded from the Qt website. The installer had a GUI and took a long time, but went smoothly.
+* I installed the open source media player mpv (Anki requires it) using Ubuntu's apt package tool. This went smoothly.
+* Finally, I installed the LAME MP3 encoder (Anki requires it) using apt. No issues.
+* Then I had to install six Python packages via easy_install (had to go to an Anki "requirements.txt" file to find out which ones). This went smoothly.
+* I installed PyQt via the Pip package manager for Python.
+* I cloned the Anki repository.
+* I ran the build script ./tools/build_ui.sh. No errors!
+* I ran the file ./runanki. Got an error because it couldn't find the module _sqlite3.
+* Following some GitHub forum advice, I installed libsqlite3-dev via apt-get, then reran the ./configure script for Python with the option --enable-loadable-sqlite-extensions. Then did make and make install again.
+* Retried ./runanki. This time got an error because it couldn't find the decorator package for Python. I thought  I'd installed that in an earlier step. Sigh. When I try to reinstall, I'm told it's already installed.
+* I tried installing the decorator package with Pip specifically for Python 3.7: python3.7 -m pip install decorator. That seemed to work.
+* ./runanki again. This time it can't find pyaudio. Try to install it as in the previous step, but get a confusing error message. Learn that pyaudio isn't compatible with Python 3.7 yet. Great.
+* I download Python 3.6 through apt-get. Try to install pyaudio with python3.6 -m pip install pyaudio. Same error message. 
+* At this point I realize there's probably a lot of things I don't understand about how Anki is looking for Python, what version it's using, etc. I give up since it's been two and a half hours and I have a lot of other work to do.
