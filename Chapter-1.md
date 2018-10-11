@@ -1,6 +1,6 @@
 # Chapter 1: Building Neovim
 
-Building neovim from source was a simple process. We used Ubuntu 16.04.
+Building Neovim from source was a simple process. We used Ubuntu 16.04.
 
 First, we got the build prerequisites with
 
