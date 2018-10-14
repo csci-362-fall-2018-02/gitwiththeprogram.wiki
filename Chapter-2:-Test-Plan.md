@@ -1,4 +1,4 @@
-Test Plan:
+Test Plan: 
 Testing process-
 
 Requirements traceability-
