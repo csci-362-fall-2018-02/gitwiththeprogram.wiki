@@ -8,15 +8,12 @@ Commands are key features in neovim’s function, and if they operate as intende
 Neovim commands 
 
 ## Testing schedule
-* October 15th - November 9th (3rd deliverable):
-Develop test code
+* October 15th - November 9th (3rd deliverable): develop test code;
 Automated testing framework
 * November 9th - November 19th (4th deliverable):
-Create 25 test cases
-Run automated testing
+Create 25 test cases; run automated testing
 * November 19th-November 25th (5th deliverable):
-Design and inject 5 faults 
-Exercise framework and analyze results 
+Design and inject 5 faults; exercise framework and analyze results 
 
 ## Test recording procedures
 Redirect test results to text file.
