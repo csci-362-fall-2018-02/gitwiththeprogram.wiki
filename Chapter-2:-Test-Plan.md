@@ -26,9 +26,9 @@ There are a mere four of us in a group for a large number of issues, we may not 
 
 ## System tests
 First 5 of 25 tests:
-* Test character delete command
-* Test insert command
-* Test cursor movement commands
-* Test line delete command
-* Test move to end of file command
+1. Test ability to write and save a new file (:wq command).
+2. Test ability to append to an existing file (:o command).
+3. Test ability to open a file and close without saving (:q! command).
+4. Test ability to delete a character (x command).
+5. Test ability to undo changes to the last line (u command).
 
