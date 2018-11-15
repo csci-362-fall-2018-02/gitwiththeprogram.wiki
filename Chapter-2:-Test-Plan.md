@@ -25,10 +25,13 @@ Linux system required.
 There are a mere four of us in a group for a large number of issues, we may not be able to touch on the more detailed issues.
 
 ## System tests
-First 5 of 25 tests:
 1. Test ability to write and save a new file (:wq command).
 2. Test ability to append to an existing file (:o command).
-3. Test ability to open a file and close without saving (:q! command).
+3. Test ability to open a file, enter text, and close without saving (:q! command).
 4. Test ability to delete a character (x command).
 5. Test ability to undo changes to the last line (u command).
-
+6. Test ability to move cursor to beginning of file (gg command).
+7. Test ability to move cursor to end of line ($ command).
+8. Test ability to move cursor to end of a word (e command).
+9. Test ability to move cursor to beginning of a word (b command).
+10. Test ability to move cursor to beginning of file (B command).
