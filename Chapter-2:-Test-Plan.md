@@ -35,3 +35,4 @@ There are a mere four of us in a group for a large number of issues, we may not 
 8. Test ability to move cursor to end of a word (e command).
 9. Test ability to move cursor to beginning of a word (b command).
 10. Test ability to move cursor to beginning of file (B command).
+11. Test ability to find the first instance a pattern in text (/ command).
