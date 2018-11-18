@@ -38,4 +38,5 @@ There are a mere four of us in a group for a large number of issues, we may not 
 11. Test ability to find the first instance of a pattern in text (/ command).
 12. Test ability to find the first instance of a pattern in text (2/ command).
 13. Test ability to find the last instance of a pattern in text (? command).
-14. Test ability to find the second-to-last instance of a pattern (2? command).
+14. Test ability to find the second-to-last instance of a pattern in text (2? command).
+15. Test ability to move through found instances of a pattern in text (n command).
