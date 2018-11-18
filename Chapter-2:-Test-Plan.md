@@ -34,7 +34,7 @@ There are a mere four of us in a group for a large number of issues, we may not 
 7. Test ability to move cursor to end of line ($ command).
 8. Test ability to move cursor to end of a word (e command).
 9. Test ability to move cursor to beginning of a word (b command).
-10. Test ability to move cursor to beginning of file (B command).
+10. Test ability to move cursor to end of file (G command).
 11. Test ability to find the first instance of a pattern in text (/ command).
 12. Test ability to find the first instance of a pattern in text (2/ command).
 13. Test ability to find the last instance of a pattern in text (? command).
