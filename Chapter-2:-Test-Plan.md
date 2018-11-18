@@ -40,7 +40,7 @@ There are a mere four of us in a group for a large number of issues, we may not 
 13. Test ability to find the last instance of a pattern in text (? command).
 14. Test ability to find the second-to-last instance of a pattern in text (2? command).
 15. Test ability to move through found instances of a pattern in text (n command).
-16. Test another way to have the ability to delete character (X command).</br>
-17.Test ability to delete an entire line (D command).</br>  
-18.Test the ability to undo text and then redo text (combination of u command and ctrl-R command).</br>
-19.Test the ability to move up in neovim text and delete text (K command and D command).</br>
+16. Test another way to have the ability to delete character (X command).  
+17.Test ability to delete an entire line (D command).   
+18.Test the ability to undo text and then redo text (combination of u command and ctrl-R command).  
+19.Test the ability to move up in neovim text and delete text (K command and D command).  
