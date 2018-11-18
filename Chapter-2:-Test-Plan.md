@@ -47,3 +47,4 @@ There are a mere four of us in a group for a large number of issues, we may not 
 20. Test the ability to move down in neovim text and delete text(combination of j, k, D command).    
 21. Test another way to move down in neovim text and delete text(combination of + and D command).  
 22. Test another way to move up in neovim text and delete text (combination of - and D command).  
+23. Test the ability to replace a char with another char (r command).  
