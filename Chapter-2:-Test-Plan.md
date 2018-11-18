@@ -42,3 +42,4 @@ There are a mere four of us in a group for a large number of issues, we may not 
 15. Test ability to move through found instances of a pattern in text (n command).
 16. Test another way to have the ability to delete character (X command).
 17.Test ability to delete an entire line (D command).
+18.Test the ability to undo text and then redo text (combination of u command and ctrl-R command)
