@@ -49,3 +49,4 @@ There are a mere four of us in a group for a large number of issues, we may not 
 22. Test another way to move up in neovim text and delete text (combination of - and D command).  
 23. Test the ability to replace a char with another char (r command).  
 24. Test replace mode for text insertion (R command).  
+25. Test the repeat last change function (. command).  
