@@ -37,3 +37,4 @@ There are a mere four of us in a group for a large number of issues, we may not 
 10. Test ability to move cursor to beginning of file (B command).
 11. Test ability to find the first instance of a pattern in text (/ command).
 12. Test ability to find the first instance of a pattern in text (2/ command).
+13. Test ability to find the last instance of a pattern in text (? command).
