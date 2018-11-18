@@ -43,4 +43,5 @@ There are a mere four of us in a group for a large number of issues, we may not 
 16. Test another way to have the ability to delete character (X command).  
 17. Test ability to delete an entire line (D command).   
 18. Test the ability to undo text and then redo text (combination of u command and ctrl-R command).  
-19. Test the ability to move up in neovim text and delete text (K command and D command).  
+19. Test the ability to move up in neovim text and delete text (combination k command and D command).  
+20. Test the ability to move down in neovim text and delete text(combination of j, k, D command). 
