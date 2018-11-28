@@ -26,5 +26,4 @@ Here is an example Neovim command file entered by the tester for Test 1:
 > nvim \<space\> test01-output.txt \<enter\> \<i\> Testing the insert function \<enter\> \<esc\> :wq \<enter\> 
 
 And here is the correct output it should produce:
-> 
-Testing the insert function
+> Testing the insert function
