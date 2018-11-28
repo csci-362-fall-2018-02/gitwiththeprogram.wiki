@@ -53,6 +53,10 @@ Expected Results of test cases due to faults:
 I expect the results of the test cases to be impacted greatly, mostly because of the first and second fault injection. 
 
 Results in test cases:
-Fault 1: All test cases passed, the fault caused no change. 
+Fault 1: All test cases passed, the fault caused no change.   
+Fault 2: All test cases passed, the fault caused no change.  
+Fault 3: All test cases passed, the fault caused no change.   
+Fault 4: All test cases passed, the fault caused no change.  
+Fault 5: All test cases passed, the fault caused no change.  
 
 
