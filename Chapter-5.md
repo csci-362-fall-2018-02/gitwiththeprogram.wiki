@@ -17,7 +17,17 @@ changed -- to ++
 
 I assume this will make the coordinates of where the cursor is go up instead of down, or the opposite of what it's suppose to do.
 
-3)
+3) ~/Desktop/neovim/src/nvim/tui
+if (button == **2**) {
+    len += (size_t)snprintf(buf + len, sizeof(buf) - len, "Left");
+  } else if (button == **1**) {
+    len += (size_t)snprintf(buf + len, sizeof(buf) - len, "Middle");
+  } else if (button == 3) {
+    len += (size_t)snprintf(buf + len, sizeof(buf) - len, "Right");
+  }
+Switched 1 and 2
+
+I predict that this will cause the buttons to choose the wrong direction. I switched the 1 and 2, so it will go the opposite directions than planned.
 
 4)
 
