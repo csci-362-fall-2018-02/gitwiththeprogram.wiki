@@ -12,5 +12,7 @@ Documented below where the faults are and what was changed:
 
 5)
 
+Expected Results of test cases due to faults:
+
 Results in test cases:
 
