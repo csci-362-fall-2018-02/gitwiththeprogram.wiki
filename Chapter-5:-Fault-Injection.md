@@ -50,6 +50,7 @@ Switched the HL_ITALIC and HL_BOLD
 I don't think this will effect our test cases, will be interesting to see results. It will depend on if the bash script accounts for bold and italics when comparing two files.  
 
 Expected Results of test cases due to faults:
+I expect the results of the test cases to be impacted greatly, mostly because of the first and second fault injection. 
 
 Results in test cases:
 
