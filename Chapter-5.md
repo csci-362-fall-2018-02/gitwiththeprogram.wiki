@@ -2,7 +2,9 @@ Inject 5 faults into the Neovim code.
 
 Documented below where the faults are and what was changed:
 
-1) 
+1) ~/Desktop/neovim/src/nvim/tui
+
+
 
 2)
 
