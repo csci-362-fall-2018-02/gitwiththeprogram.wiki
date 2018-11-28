@@ -1,7 +1,7 @@
 # How to Add and Run Tests
 Our framework is set up so that a tester simply has to add two files in the appropriate folders to add a new test: 
 
-* A text file to `TestAutomation/testCasesExecutables` which contains a sequence of Neovim commands. Name it `test01.txt`, with the 01 changed to the appropriate number.
+* A text file to `TestAutomation/testCasesExecutables` which contains a description of the test on the first line and a sequence of Neovim commands on the second line. Name it `test01.txt`, with the 01 changed to the appropriate number.
 * A text file to `TestAutomation/testCases` containing the desired result of executing those Neovim commands. Name it `correct-test01.txt`, with the 01 changed to the appropriate number. Any non-alphanumeric characters need to be surrounded by angle brackets and called by the name used by PyAutoGUI (see [here](https://pyautogui.readthedocs.io/en/latest/keyboard.html#keyboard-keys)). For example, a spacebar input is written `<space>` and the escape key is `<esc>`.
 
 After adding all desired tests, run the script `TestAutomation/scripts/runAllTests.sh`. An HTML report will be generated in `TestAutomation/reports`.
@@ -23,6 +23,8 @@ We created five initial tests for this framework:
 5. Test ability to undo changes to the last line (u command).
 
 Here is an example Neovim command file entered by the tester for Test 1 (`TestAutomation/testCasesExecutables/test01.txt`):
+> Test ability to write and save a new file (:wq command). 
+
 > nvim \<space\> test01-output.txt \<enter\> \<i\> Testing the insert function \<enter\> \<esc\> :wq \<enter\> 
 
 And here is the correct output it should produce (`TestAutomation/testCases/correct-test01.txt`):
