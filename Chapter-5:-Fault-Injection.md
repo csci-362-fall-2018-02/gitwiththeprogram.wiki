@@ -29,9 +29,25 @@ Switched 1 and 2
   
 I predict that this will cause the buttons to choose the wrong direction. I switched the 1 and 2, so it will go the opposite directions than planned.  
   
-4)
+4) ~/Desktop/neovim/src/nvim/tui/tui.c  
 
-5)
+for (size_t ms = 0; ms **<=** 100 && !tui_is_stopped(ui);) {  
+    ms += (loop_poll_events(&tui_loop, 20) ? 20 : 1);  
+  }  
+Changed < to <=  
+
+Should go for an extra loop, means the startup will be longer by 1ms.  
+I don't think this will effect our test cases, will be interesting to see results.
+  
+5)~/Desktop/neovim/src/nvim/tui/tui.c
+
+int attr = ui->rgb ? attrs.rgb_ae_attr : attrs.cterm_ae_attr;  
+  bool bold = attr & HL_ITALIC;  
+  bool italic = attr & HL_BOLD;  
+
+Switched the HL_ITALIC and HL_BOLD  
+
+I don't think this will effect our test cases, will be interesting to see results. It will depend on if the bash script accounts for bold and italics when comparing two files.  
 
 Expected Results of test cases due to faults:
 
